@@ -1,0 +1,66 @@
+.pp { padding-top: 56px; padding-bottom: 96px; }
+.pp-hero { padding-bottom: 40px; border-bottom: 2px solid var(--ink); margin-bottom: 48px; }
+.pp-title { font-size: clamp(2.3rem, 5.5vw, 4.2rem); margin-bottom: 14px; }
+.pp-date { color: var(--muted); margin: 0 0 24px; }
+.pp-delete-btn {
+  background: #e53935;
+  color: #fff !important;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.pp-layout { display: grid; grid-template-columns: 240px 1fr; gap: 56px; align-items: start; }
+.pp-toc {
+  position: sticky;
+  top: 88px;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  padding: 18px 18px 14px;
+}
+.pp-toc__title {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 10px;
+}
+.pp-toc ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 0.88rem; }
+.pp-toc a { text-decoration: none; }
+.pp-toc a:hover { color: var(--violet); text-decoration: underline; }
+
+.pp-body { max-width: 720px; font-size: 1.02rem; }
+.pp-body h2 {
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  margin: 48px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--ink);
+  scroll-margin-top: 88px;
+}
+.pp-body h3 { font-size: 1.05rem; margin: 24px 0 8px; }
+.pp-body p { margin: 0 0 14px; }
+.pp-body ul { margin: 0 0 14px; padding-left: 22px; }
+.pp-body li { margin-bottom: 6px; }
+.pp-body li::marker { color: var(--violet); }
+.pp-body a:not(.us-btn) { color: var(--violet); font-weight: 600; }
+
+.pp-delete {
+  margin-top: 48px;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  box-shadow: 8px 8px 0 #e53935;
+  padding: 4px 28px 28px;
+}
+.pp-delete h2 { margin-top: 24px; }
+.pp-delete .pp-delete-btn { margin: 4px 0 8px; }
+
+@media (max-width: 860px) {
+  .pp-layout { grid-template-columns: 1fr; gap: 32px; }
+  .pp-toc { position: static; }
+}
+@media (max-width: 560px) {
+  .pp-delete { padding: 4px 18px 22px; }
+}

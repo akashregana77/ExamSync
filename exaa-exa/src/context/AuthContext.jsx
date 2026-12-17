@@ -1,6 +1,14 @@
 import { createContext, useContext, useState, useEffect } from 'react';
-import { db } from '../firebase';
-import { doc, getDoc } from 'firebase/firestore';
+
+// Firebase is loaded on demand so public pages (landing, privacy policy)
+// don't pay for the Firestore SDK on first load.
+async function fetchCollegeDoc(cid) {
+  const [{ db }, { doc, getDoc }] = await Promise.all([
+    import('../firebase'),
+    import('firebase/firestore'),
+  ]);
+  return getDoc(doc(db, 'examsync', cid));
+}
 
 const AuthContext = createContext(null);
 
@@ -32,8 +40,7 @@ export function AuthProvider({ children }) {
     if (collegeId && collegeId.trim()) {
       try {
         const cid = collegeId.trim().toLowerCase();
-        const collegeRef = doc(db, 'examsync', cid);
-        const collegeSnap = await getDoc(collegeRef);
+        const collegeSnap = await fetchCollegeDoc(cid);
 
         if (!collegeSnap.exists()) {
           return { success: false, error: 'College not found. Check your college code.' };
@@ -83,8 +90,7 @@ export function AuthProvider({ children }) {
 
     try {
       const cid = collegeId.trim().toLowerCase();
-      const collegeRef = doc(db, 'examsync', cid);
-      const collegeSnap = await getDoc(collegeRef);
+      const collegeSnap = await fetchCollegeDoc(cid);
 
       if (!collegeSnap.exists()) {
         return { success: false, error: 'College not found. Check your college code.' };
