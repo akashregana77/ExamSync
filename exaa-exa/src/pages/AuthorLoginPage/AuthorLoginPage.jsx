@@ -29,7 +29,7 @@ export default function AuthorLoginPage() {
     <AuthLayout
       role="author"
       title="Author sign in"
-      subtitle="Use the credentials your college admin registered for you as an examite."
+      subtitle="Use the credentials your college admin registered for you as an author."
     >
       <form onSubmit={handleSubmit} className="auth-form" noValidate>
         <div className="neo-field">

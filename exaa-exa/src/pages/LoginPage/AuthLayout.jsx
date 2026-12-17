@@ -34,9 +34,9 @@ export default function AuthLayout({ role, title, subtitle, children }) {
         </div>
         <div className="auth-brand__copy">
           <h2 className="neo-display">
-            Build the prep kit<br />your students <em>actually</em> use.
+            Everything your campus<br />needs, <em>in sync</em>.
           </h2>
-          <p>Syllabus, notes, PYQs and Pakka Pass questions — curated in one place.</p>
+          <p>Portfolios, projects, interview practice and exam prep — managed in one place.</p>
         </div>
       </aside>
 

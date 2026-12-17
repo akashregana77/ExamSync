@@ -47,7 +47,7 @@ export default function AdminLayout({ title, eyebrow, subtitle, crumbs, actions,
             </NavLink>
             {isAdmin && (
               <NavLink to="/admin/examites" className={({ isActive }) => `ad-nav__link${isActive ? ' is-active' : ''}`}>
-                <Users size={16} /> <span>Examites</span>
+                <Users size={16} /> <span>Authors</span>
               </NavLink>
             )}
           </nav>

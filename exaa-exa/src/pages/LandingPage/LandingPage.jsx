@@ -50,7 +50,7 @@ export default function LandingPage() {
       {/* ── Navigation bar ── */}
       <header className="lp-header">
         <div className="lp-header__inner">
-          <Link to="/" className="lp-brand" aria-label="ExamSync Home">
+          <Link to="/" className="lp-brand" aria-label="UniSync Home">
             <Logo size={26} />
           </Link>
         </div>
@@ -61,7 +61,7 @@ export default function LandingPage() {
         <section className="lp-hero">
           {/* Main Title */}
           <h1 className="lp-title neo-display">
-            Explore the <span className="lp-title__accent">ExamSync</span>
+            Meet <span className="lp-title__accent">UniSync</span>, your AI college companion
           </h1>
 
           {/* Action CTAs (placed before the banner image) */}
@@ -76,7 +76,7 @@ export default function LandingPage() {
                 <GooglePlayIcon size={24} />
               </div>
               <div className="lp-cta__content">
-                <span className="lp-cta__eyebrow">Explore ExamSync on</span>
+                <span className="lp-cta__eyebrow">Get UniSync on</span>
                 <span className="lp-cta__main">Google Play Store</span>
               </div>
               <ExternalLink size={16} className="lp-cta__arrow" />
@@ -118,7 +118,7 @@ export default function LandingPage() {
             <div className="lp-banner-frame">
               <img
                 src={bannerImg}
-                alt="ExamSync is now live on UniSync"
+                alt="UniSync - AI College Companion is now live"
                 className="lp-banner-img"
                 loading="eager"
               />
@@ -164,7 +164,7 @@ export default function LandingPage() {
           </div>
         </div>
         <div className="lp-footer__bottom">
-          <span>&copy; {new Date().getFullYear()} ExamSync · UniSync. All rights reserved.</span>
+          <span>&copy; {new Date().getFullYear()} UniSync - AI College Companion. All rights reserved.</span>
         </div>
       </footer>
     </div>

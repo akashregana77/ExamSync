@@ -44,7 +44,7 @@ export default function EditExamiteDialog({ examite, collegeId, allSubjects, onC
 
   return (
     <Modal
-      title="Edit examite"
+      title="Edit author"
       subtitle={`Editing ${examite.username}`}
       onClose={onClose}
       busy={saving}

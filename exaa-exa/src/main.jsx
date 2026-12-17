@@ -23,7 +23,7 @@ class ErrorBoundary extends Component {
           <h1 className="neo-display">We hit a snag.</h1>
           <p>Reloading usually fixes it. If it keeps happening, share the details below with the team.</p>
           <button type="button" className="crash-screen__btn" onClick={() => window.location.reload()}>
-            Reload ExamSync
+            Reload UniSync
           </button>
           <details>
             <summary>Technical details</summary>
