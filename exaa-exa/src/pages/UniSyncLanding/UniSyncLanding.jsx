@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { UniSyncMark, UsHeader, UsFooter } from './UsChrome';
-import { PLAY_STORE_URL, INSTAGRAM_URL, useUsPage } from './usSite';
+import { PLAY_STORE_URL, INSTAGRAM_URL, APP_NAME, useUsPage } from './usSite';
 import './UniSyncLanding.css';
 
 const FEATURES = [
@@ -47,7 +47,7 @@ function Arrow() {
 }
 
 export default function UniSyncLanding() {
-  useUsPage('UniSync — Your campus, in sync');
+  useUsPage(APP_NAME);
 
   return (
     <div className="us-page">
@@ -63,8 +63,8 @@ export default function UniSyncLanding() {
                 Your whole campus, <em>in&nbsp;sync.</em>
               </h1>
               <p className="us-lede">
-                UniSync is the student app for building your portfolio, sharing projects,
-                practicing interviews and preparing for exams — all in one place.
+                <strong>{APP_NAME}</strong> is a free student app that helps college students build
+                a portfolio, share projects, practice interviews with AI and prepare for exams — all in one place.
               </p>
               <div className="us-hero__actions">
                 <a className="us-btn us-btn--primary" href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">
@@ -123,6 +123,28 @@ export default function UniSyncLanding() {
                 </span>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* ── Purpose & data use (required for Google OAuth verification) ── */}
+        <section className="us-section" id="about">
+          <div className="us-wrap">
+            <div className="us-section__head">
+              <p className="us-kicker">About the app</p>
+              <h2 className="us-h2">What {APP_NAME} is for</h2>
+            </div>
+            <p className="us-lede">
+              {APP_NAME} is an AI-powered companion for college students. It helps you turn your
+              projects, skills and resume into a shareable portfolio, practice mock interviews with AI
+              feedback, find teammates on campus, and prepare for exams with branch-wise notes and
+              important questions (ExamSync).
+            </p>
+            <p className="us-lede">
+              <strong>How we use your Google account:</strong> you can sign in with Google. We only use
+              your name, email address and profile photo to create your account and personalise the app.
+              We do not sell this data or use it for advertising. See our{' '}
+              <Link to="/privacypolicy">Privacy Policy</Link> for details, including how to delete your account.
+            </p>
           </div>
         </section>
 

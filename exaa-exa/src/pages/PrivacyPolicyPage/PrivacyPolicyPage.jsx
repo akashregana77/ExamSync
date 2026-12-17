@@ -20,7 +20,7 @@ const TOC = [
 ];
 
 export default function PrivacyPolicyPage() {
-  useUsPage('Privacy Policy — UniSync');
+  useUsPage('Privacy Policy — UniSync - AI College Companion');
 
   return (
     <div className="us-page">
@@ -46,7 +46,7 @@ export default function PrivacyPolicyPage() {
 
           <article className="pp-body">
             <p>
-              This Privacy Policy explains how <strong>UniSync</strong> (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;)
+              This Privacy Policy explains how <strong>UniSync - AI College Companion</strong> (&quot;UniSync&quot;) (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;)
               collects, uses, and protects information when you use the UniSync mobile application.
               UniSync is a student-focused platform that provides tools such as project sharing,
               portfolio building, interview preparation, and collaboration features.
