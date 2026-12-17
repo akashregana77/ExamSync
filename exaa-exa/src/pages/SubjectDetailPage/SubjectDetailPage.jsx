@@ -275,7 +275,7 @@ export default function SubjectDetailPage() {
   // Handle coin-based unlock
   const handleUnlock = async () => {
     if (!storedUserId) {
-      toast.error('We couldn’t find your student ID', 'Open ExamSync again from your college app.');
+      toast.error('We couldn’t find your student ID', 'Open UniSync again from your college app.');
       return;
     }
     if (userCoins === null || userCoins < UNLOCK_COST) {
@@ -403,7 +403,7 @@ export default function SubjectDetailPage() {
                 </NeoButton>
                 <p className="sd-paywall__hint">
                   {userCoins === null
-                    ? 'Open ExamSync from your college app to use your coins.'
+                    ? 'Open UniSync from your college app to use your coins.'
                     : <>You need <strong>{UNLOCK_COST - userCoins} more coins</strong> to unlock this.</>}
                 </p>
               </>

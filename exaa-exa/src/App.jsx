@@ -46,7 +46,7 @@ function AppRoutes() {
       <div className="app-container">
         <Suspense fallback={null}>
         <Routes>
-          <Route path="/" element={<Navigate to="/admin" replace />} />
+          <Route path="/" element={<UniSyncLanding />} />
           <Route path="/admin" element={isAdmin ? <AdminDashboard /> : <AuthorDashboard />} />
           <Route path="/admin/add-syllabus" element={<AddSyllabus />} />
           <Route path="/admin/cheatsheets" element={<AdminCheatsheets />} />

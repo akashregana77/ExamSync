@@ -34,7 +34,7 @@ export default function LoginPage() {
     <AuthLayout
       role="admin"
       title="Welcome back"
-      subtitle="Sign in to manage subjects, examites and cheatsheets for your college."
+      subtitle="Sign in to manage subjects, authors and cheatsheets for your college on UniSync."
     >
       <form onSubmit={handleSubmit} className="auth-form" noValidate>
         <div className="neo-field">

@@ -133,7 +133,7 @@ export default function ManageExamites() {
     const ok = await confirm({
       title: `Remove ${examiteUsername}?`,
       message: 'They will no longer be able to sign in or edit cheat sheets. Content they created stays.',
-      confirmLabel: 'Remove examite',
+      confirmLabel: 'Remove author',
       tone: 'danger',
     });
     if (!ok) return;
@@ -143,7 +143,7 @@ export default function ManageExamites() {
       setExamites(res.data);
       toast.success(`${examiteUsername} removed`);
     } catch (err) {
-      toast.error('Could not remove examite', err.message);
+      toast.error('Could not remove author', err.message);
     }
   };
 
@@ -158,9 +158,9 @@ export default function ManageExamites() {
 
   return (
     <AdminLayout
-      crumbs={[{ label: 'Dashboard', to: '/admin' }, { label: 'Examites' }]}
+      crumbs={[{ label: 'Dashboard', to: '/admin' }, { label: 'Authors' }]}
       eyebrow={user?.collegeName || 'College'}
-      title="Examites"
+      title="Authors"
       subtitle="Authors who can edit syllabus and build cheat sheets for the subjects you assign them."
     >
       <div className="ad-grid">
@@ -183,7 +183,7 @@ export default function ManageExamites() {
             ) : visible.length === 0 ? (
               <EmptyState
                 compact
-                title={q ? 'No matches' : 'No examites yet'}
+                title={q ? 'No matches' : 'No authors yet'}
                 message={q ? 'Try a different username.' : 'Add your first author with the form.'}
               />
             ) : (
@@ -196,7 +196,7 @@ export default function ManageExamites() {
 
         <aside className="ad-panel ad-panel--accent">
           <div className="ad-panel__head">
-            <h2 className="ad-panel__title"><Plus size={18} /> Add an examite</h2>
+            <h2 className="ad-panel__title"><Plus size={18} /> Add an author</h2>
           </div>
 
           <form className="ad-form" onSubmit={handleAdd} noValidate>
@@ -253,7 +253,7 @@ export default function ManageExamites() {
             )}
 
             <NeoButton type="submit" size="big" fullWidth icon={Plus} loading={saving}>
-              {saving ? 'Adding…' : 'Add examite'}
+              {saving ? 'Adding…' : 'Add author'}
             </NeoButton>
           </form>
         </aside>

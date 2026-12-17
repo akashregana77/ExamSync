@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { PLAY_STORE_URL, INSTAGRAM_URL, CONTACT_EMAIL } from './usSite';
+import { PLAY_STORE_URL, INSTAGRAM_URL, CONTACT_EMAIL, APP_NAME } from './usSite';
 
 export function UniSyncMark({ size = 32 }) {
   return (
@@ -16,9 +16,9 @@ export function UsHeader() {
   return (
     <header className="us-header">
       <div className="us-wrap us-header__inner">
-        <Link to="/" className="us-brand" aria-label="UniSync home">
+        <Link to="/" className="us-brand" aria-label={`${APP_NAME} home`}>
           <UniSyncMark size={30} />
-          <span>UniSync</span>
+          <span>{APP_NAME}</span>
         </Link>
         <nav className="us-nav" aria-label="Main">
           <a href="/#features">Features</a>
@@ -40,7 +40,7 @@ export function UsFooter() {
         <div className="us-footer__brand">
           <Link to="/" className="us-brand us-brand--light">
             <UniSyncMark size={28} />
-            <span>UniSync</span>
+            <span>{APP_NAME}</span>
           </Link>
           <p>Made by students at GMR Institute of Technology, Rajam.</p>
         </div>
@@ -53,7 +53,7 @@ export function UsFooter() {
         </ul>
       </div>
       <div className="us-wrap us-footer__bottom">
-        <span>&copy; {new Date().getFullYear()} UniSync. All rights reserved.</span>
+        <span>&copy; {new Date().getFullYear()} {APP_NAME}. All rights reserved.</span>
       </div>
     </footer>
   );
