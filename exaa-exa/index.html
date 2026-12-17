@@ -4,17 +4,31 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <meta name="description" content="ExamSync — Your structured academic resource platform for exam preparation. Access subjects, roadmaps, notes, and important questions." />
+    <meta name="description" content="UniSync - AI College Companion is a free student app to build your portfolio, share projects, practice interviews with AI and prepare for exams." />
+    <meta property="og:title" content="UniSync - AI College Companion" />
+    <meta property="og:site_name" content="UniSync - AI College Companion" />
+    <meta name="application-name" content="UniSync - AI College Companion" />
     <meta name="theme-color" content="#0D0D0D" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <title>ExamSync — Smart exam prep</title>
+    <!-- Non-blocking font load: text paints immediately with system fallbacks -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" /></noscript>
+    <title>UniSync - AI College Companion</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Static fallback for crawlers / no-JS; replaced by React on load -->
+      <main style="font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;line-height:1.6">
+        <h1>UniSync - AI College Companion</h1>
+        <p>UniSync - AI College Companion is a free student app that helps college students build a portfolio, share projects, practice interviews with AI, find teammates and prepare for exams.</p>
+        <p>You can sign in with Google. We only use your name, email address and profile photo to create your account and personalise the app. We do not sell this data.</p>
+        <p><a href="/privacypolicy">Privacy Policy</a> · <a href="https://play.google.com/store/apps/details?id=com.tejavarshith.UniSyncv1">Get it on Google Play</a></p>
+      </main>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
