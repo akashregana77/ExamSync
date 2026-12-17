@@ -51,6 +51,8 @@ body:has(.us-page) { overflow-x: clip !important; }
 .us-page *::before,
 .us-page *::after { box-sizing: border-box; }
 .us-page a { color: inherit; }
+/* Global dark-theme heading/paragraph colours must not leak into the light site */
+.us-page :where(h1, h2, h3, h4, h5, h6, p, li) { color: inherit; }
 
 .us-wrap {
   width: 100%;
